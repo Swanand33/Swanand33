@@ -1,144 +1,130 @@
-# Hi there, I'm Swanand 👋
-
-## About Me
-- **Data & AI Engineer** specializing in Production AI Applications, RAG Systems, and Data Analytics  
-- Building **live SaaS applications** with AI at the core  
-- Background in **Data engineering, analytics**, and **AI-powered automation**  
-- Passionate about creating production-ready AI solutions that solve real problems  
-- Based in **India**
-
-## 🌟 Live Production Applications
-
 <div align="center">
 
-### 🚀 [DocGrit](https://docgrit.com) | AI API Documentation Generator
-*Automated endpoint detection • Intelligent documentation generation • Interactive API explorer*
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=AI+Developer+%7C+Gen+AI+Engineer;Building+Production+AI+Systems+That+Ship" alt="Typing SVG" /></a>
 
-### 📊 [Data Quality Detective](https://mdqd.vercel.app) | CSV Analysis Tool
-*Automated quality checks • Anomaly detection • Comprehensive data insights*
+<br/>
 
-### 📰 [ClearFeed](https://clearfeed-news.vercel.app) | AI News Aggregator
-*Real-time news aggregation • AI-powered scoring • Smart categorization*
-
-[![Visit DocGrit](https://img.shields.io/badge/🚀_Visit-DocGrit-4285F4?style=for-the-badge)](https://docgrit.com)
-[![Visit MDQD](https://img.shields.io/badge/📊_Visit-Data_Quality_Detective-FF6B6B?style=for-the-badge)](https://mdqd.vercel.app)
-[![Visit ClearFeed](https://img.shields.io/badge/📰_Visit-ClearFeed-00D9FF?style=for-the-badge)](https://clearfeed-news.vercel.app)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Swanand%20Potnis&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Production%20AI%20%E2%80%A2%20RAG%20Systems%20%E2%80%A2%20LLM%20Engineering&descSize=18&descAlignY=52" width="100%"/>
 
 </div>
 
+<br/>
 
-## 🛠️ Technologies & Tools
-<div align="center">
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/-Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
-![Databricks](https://img.shields.io/badge/-Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/-Seaborn-3776AB?style=flat-square&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-
-![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=google&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-![Pinecone](https://img.shields.io/badge/-Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
-![FAISS](https://img.shields.io/badge/-FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/-ChromaDB-FF6584?style=flat-square&logo=databricks&logoColor=white)
-
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![REST API](https://img.shields.io/badge/-REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![AWS S3](https://img.shields.io/badge/-AWS%20S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white)
-![Google BigQuery](https://img.shields.io/badge/-BigQuery-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-</div>
-
-
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Swanand33&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swanand33&layout=compact&theme=radical" alt="Top Languages" />
-</div>
-
-## 🎯 What I'm Working On
-
-- 🚀 **Production AI Apps:** Building and scaling live SaaS applications with AI capabilities
-- 🔗 **Advanced RAG Systems:** Implementing production-ready retrieval-augmented generation pipelines
-- 📊 **AI-Enhanced Analytics:** Creating intelligent data analysis tools with LLM integration
-- 🤖 **LangChain Applications:** Developing complex AI workflows and agent-based systems
-
-## 🏆 Certifications & Achievements
-
-🏅 **Databricks:** Generative AI Fundamentals (2024)  
-🏅 **Dataiku:** Core Designer & Developer (2024)  
-🏅 **Coursera:** Prompt Engineering for ChatGPT (2023)  
-🏅 **LinkedIn Learning:** Data Analyst Career Track (2023)  
-🏅 **Google:** Crash Course on Python (2022)
-
-## 📊 Experience Highlights
-
-✅ **Built 3+ live production AI applications** serving real users  
-✅ **17+ GitHub repositories** spanning AI applications and data analytics  
-✅ **Improved data accuracy by 20%** through automated quality checks  
-✅ **Created end-to-end RAG systems** with vector databases and LangChain  
-✅ **Developed API-first solutions** with FastAPI and modern web frameworks
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swanandpotnis/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=react&logoColor=white)](https://swanand33.netlify.app/)
-[![Medium](https://img.shields.io/badge/-Medium-000000?style=flat-square&logo=Medium&logoColor=white)](https://medium.com/@SwanandPotnis)
-[![DocGrit](https://img.shields.io/badge/-DocGrit-4285F4?style=flat-square&logo=googledocs&logoColor=white)](https://docgrit.com)
-
-## 💼 Open to Opportunities
-
-Currently seeking opportunities in:
-- **Gen AI Engineer**
-- **AI Developer** 
-- **Data Analyst**
-- **Data Engineer** 
-- **Python Developer**
-- **Data Analyst** 
-- **AI/ML** 
-- **Business Analyst**
+<p align="center">
+<a href="https://www.linkedin.com/in/swanandpotnis/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://swanand33.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://medium.com/@SwanandPotnis"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+<a href="https://docgrit.com"><img src="https://img.shields.io/badge/DocGrit-4285F4?style=for-the-badge&logo=googledocs&logoColor=white"/></a>
+</p>
 
 ---
 
-⭐️ **Fun Fact:** I don't just talk about AI. I ship production apps with it! Check out my live projects above.
+### `> whoami`
+
+```python
+class SwanandPotnis:
+    role      = "AI Developer & Gen AI Engineer"
+    focus     = ["Production AI Apps", "RAG Pipelines", "LLM Engineering"]
+    stack     = ["Python", "LangChain", "LlamaIndex", "FastAPI", "Vector DBs"]
+    shipping  = ["DocGrit", "Data Quality Detective", "ClearFeed", "llm-assert"]
+    motto     = "I don't just talk about AI — I ship production apps with it."
+```
+
+---
+
+## 🚀 Live in Production
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/-LIVE-brightgreen?style=flat-square"/> &nbsp; [DocGrit](https://docgrit.com)
+**AI API Documentation Generator**
+
+Paste an endpoint. Get production-ready docs.
+Automated endpoint detection, intelligent generation,
+and an interactive API explorer — zero manual writing.
+
+<a href="https://docgrit.com"><img src="https://img.shields.io/badge/Launch_App-4285F4?style=for-the-badge&logo=rocket&logoColor=white" height="28"/></a>
+
+`Python` `FastAPI` `LLM Integration` `REST API`
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/-LIVE-brightgreen?style=flat-square"/> &nbsp; [Data Quality Detective](https://mdqd.vercel.app)
+**AI-Powered CSV Analysis Tool**
+
+Drop a CSV. Get a full quality audit.
+Automated checks, anomaly detection, and
+comprehensive insights — data hygiene on autopilot.
+
+<a href="https://mdqd.vercel.app"><img src="https://img.shields.io/badge/Launch_App-FF6B6B?style=for-the-badge&logo=rocket&logoColor=white" height="28"/></a>
+
+`Python` `Data Analysis` `Anomaly Detection` `Vercel`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/-LIVE-brightgreen?style=flat-square"/> &nbsp; [ClearFeed](https://clearfeed-news.vercel.app)
+**AI News Aggregator & Scorer**
+
+Real-time news aggregation with AI-powered
+relevance scoring and smart categorization.
+Signal over noise, automatically.
+
+<a href="https://clearfeed-news.vercel.app"><img src="https://img.shields.io/badge/Launch_App-00D9FF?style=for-the-badge&logo=rocket&logoColor=white" height="28"/></a>
+
+`Next.js` `Gemini AI` `Real-time` `Vercel`
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/-NEW-blueviolet?style=flat-square"/> &nbsp; [llm-assert](https://github.com/Swanand33/llm-assert)
+**LLM Behavioral Testing Library**
+
+Test LLM outputs like you test code.
+Multi-turn behavioral assertions using offline
+transformer models — no LLM-as-judge needed.
+
+<a href="https://github.com/Swanand33/llm-assert"><img src="https://img.shields.io/badge/View_Repo-6C63FF?style=for-the-badge&logo=github&logoColor=white" height="28"/></a>
+
+`Python` `Transformers` `Testing` `Open Source`
+
+</td>
+</tr>
+</table>
+
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Swanand33&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9&count_private=true" height="170"/>
+&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swanand33&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9" height="170"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swanand33&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF" width="700"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Swanand33&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FFFFFF&area=true&area_color=6C63FF" width="95%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+
+<img src="https://komarev.com/ghpvc/?username=Swanand33&color=6C63FF&style=flat-square&label=Profile+Views" alt="Profile Views" />
+
+</div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Swanand33&color=brightgreen" alt="Profile Views" />
